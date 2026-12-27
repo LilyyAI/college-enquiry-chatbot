@@ -1,88 +1,37 @@
-\# AVCOE Smart College Chatbot
+# College Enquiry Chatbot 🤖
 
+## About the Project
+College Enquiry Chatbot is a Python-based chatbot designed to answer common college-related queries through an interactive menu.
 
+## Features
+- Personalized greeting
+- College Information
+- Branches and Departments
+- Admission Enquiry
+- Fees Structure
+- Placement Information
+- Campus Facilities
+- Contact Information
+- Frequently Asked Questions
 
-\## About the Project
+## Technologies Used
+- Python
+- Conditional Statements
+- Functions
+- Basic Natural Language Processing
 
-AVCOE Smart College Chatbot is a Python-based college enquiry chatbot developed to provide basic information about Amrutvahini College of Engineering.
+## How to Run
 
-
-
-\## Features
-
-\- College Information
-
-\- Branches and Departments
-
-\- Admission Enquiry
-
-\- Fees Information
-
-\- Placement Information
-
-\- Campus Facilities
-
-\- Contact Information
-
-\- Basic Keyword Recognition
-
-\- Graphical User Interface using Tkinter
-
-
-
-\## Technologies Used
-
-\- Python
-
-\- Tkinter
-
-\- VS Code
-
-\- Command Prompt
-
-
-
-\## Project Files
-
-\- `chatbot.py` – Menu-based chatbot
-
-\- `main.py` – GUI-based chatbot
-
-
-
-\## How to Run
-
-
-
-1\. Install Python.
-
-2\. Open the project folder in Command Prompt.
-
-3\. Run:
-
-
+1. Clone this repository.
+2. Open the project folder.
+3. Run the following command:
 
 ```bash
-
-python main.py
-
+python chatbot.py
 ```
 
+## Project Status
+Basic chatbot version completed. Further improvements are planned.
 
-
-\## Future Improvements
-
-\- SQLite Database Integration
-
-\- Improved Natural Language Processing
-
-\- More college enquiry features
-
-
-
-\## Developer
-
+## Author
 LilyyAI
-
-
-

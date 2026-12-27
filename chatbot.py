@@ -1,4 +1,3 @@
-
 import time
 
 print("=" * 60)
@@ -32,22 +31,17 @@ while True:
 
     print("-" * 60)
 
-    choice = input("YOU:: Enter your choice or ask a question: ").strip()
+    choice = input("YOU:: Enter your choice (1-9): ")
 
-    message = choice.lower()
+    if choice == "1":
 
-    if message in ["9", "exit", "bye", "quit"]:
-        print("\nBOT:: Thank you,", name + "!")
-        print("BOT:: Have a wonderful day. Goodbye!")
-        break
-
-    elif message == "1" or "college" in message:
         print("\nBOT:: College Information")
         print("College Name: Amrutvahini College of Engineering")
         print("Established: 1983")
         print("Location: Sangamner, Maharashtra")
 
-    elif message == "2" or "branch" in message or "department" in message:
+    elif choice == "2":
+
         print("\nBOT:: Branches and Departments")
         print("1. Artificial Intelligence and Data Science")
         print("2. Computer Engineering")
@@ -57,22 +51,26 @@ while True:
         print("6. Mechanical Engineering")
         print("7. Civil Engineering")
 
-    elif message == "3" or "admission" in message:
+    elif choice == "3":
+
         print("\nBOT:: Admission Enquiry")
         print("Admissions are subject to university and CET Cell rules.")
         print("Contact the admission office for further details.")
 
-    elif message == "4" or "fees" in message or "fee" in message:
+    elif choice == "4":
+
         print("\nBOT:: Fees Structure")
         print("Fees depend on your branch and category.")
         print("Please contact the college for updated fees.")
 
-    elif message == "5" or "placement" in message:
+    elif choice == "5":
+
         print("\nBOT:: Placement Information")
         print("Contact the Training and Placement Cell")
         print("for recruitment and placement statistics.")
 
-    elif message == "6" or "facility" in message or "facilities" in message:
+    elif choice == "6":
+
         print("\nBOT:: Campus Facilities")
         print("Library")
         print("Computer Laboratories")
@@ -80,19 +78,27 @@ while True:
         print("Hostel")
         print("Canteen")
 
-    elif message == "7" or "contact" in message:
+    elif choice == "7":
+
         print("\nBOT:: Contact Information")
         print("College: Amrutvahini College of Engineering")
         print("Location: Sangamner, Maharashtra")
         print("Website: www.avcoe.org")
 
-    elif message == "8" or "faq" in message or "question" in message:
+    elif choice == "8":
+
         print("\nBOT:: Frequently Asked Questions")
         print("Q: Where is the college located?")
         print("A: Sangamner, Maharashtra.")
         print("Q: When was the college established?")
         print("A: 1983.")
 
+    elif choice == "9":
+
+        print("\nBOT:: Thank you,", name + "!")
+        print("BOT:: Have a wonderful day. Goodbye!")
+        break
+
     else:
-        print("\nBOT:: Sorry, I didn't understand.")
-        print("BOT:: Please try another question.")
+
+        print("\nBOT:: Invalid choice! Please try again.")
